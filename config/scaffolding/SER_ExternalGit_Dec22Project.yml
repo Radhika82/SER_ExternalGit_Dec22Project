@@ -1,0 +1,9 @@
+version: "1.0"
+info:
+  model: int-scaffold
+packages:
+- name: SER_ExternalGit_Dec22Project
+  gitServerName: SRC_GH_Personal_SH
+  gitUrl: https://github.com/Radhika82
+  gitUsername: Radhika82
+  gitBranch: main
